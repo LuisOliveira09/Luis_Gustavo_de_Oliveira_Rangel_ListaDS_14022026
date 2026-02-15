@@ -1,0 +1,14 @@
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\bin\Debug\net10.0\ex8.exe
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\bin\Debug\net10.0\ex8.deps.json
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\bin\Debug\net10.0\ex8.runtimeconfig.json
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\bin\Debug\net10.0\ex8.dll
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\bin\Debug\net10.0\ex8.pdb
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\obj\Debug\net10.0\ex8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\obj\Debug\net10.0\ex8.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\obj\Debug\net10.0\ex8.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\obj\Debug\net10.0\ex8.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\obj\Debug\net10.0\ex8.dll
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\obj\Debug\net10.0\refint\ex8.dll
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\obj\Debug\net10.0\ex8.pdb
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\obj\Debug\net10.0\ex8.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\Exercicios de DS\ex8\ex8\obj\Debug\net10.0\ref\ex8.dll
